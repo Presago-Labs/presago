@@ -29,6 +29,8 @@ class VendorIntegrityTests(unittest.TestCase):
 
         import hashlib
 
+import utils.transport
+import utils.session
         content = self.bundle.read_bytes()
 
         self.package = {
